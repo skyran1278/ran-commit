@@ -6,6 +6,10 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [0.0.22]
+
+- Generated commit messages now replace any instruction text in the Source Control input box instead of being added to it.
+
 ## [0.0.21]
 
 - Prompts are now trimmed to fit the model's context window, so large diffs no longer fail with a context-length error
