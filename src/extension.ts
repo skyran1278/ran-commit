@@ -276,9 +276,9 @@ export function activate(context: vscode.ExtensionContext) {
                 },
               },
             );
-            repo.inputBox.value = userMessage
-              ? `${userMessage}\n\n${generated}`
-              : generated;
+            // The input box text was an instruction for the model, not part
+            // of the commit: replace it with the generated message.
+            repo.inputBox.value = generated;
           } catch (err: unknown) {
             const detail = describeError(err);
             outputChannel.error(`${selected.label} failed: ${detail}`);
