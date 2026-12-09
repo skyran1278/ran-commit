@@ -6,6 +6,11 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [0.0.23]
+
+- Updated the Perplexity model list to current models: Claude 5.5 / Fable 5.2, GPT-6.2, Gemini 4 and Gemini 3.8 Flash, Grok 4.7. Removed models Perplexity no longer lists.
+- Added the `fable` and `best` model aliases for the Claude CLI method.
+
 ## [0.0.22]
 
 - Generated commit messages now replace any instruction text in the Source Control input box instead of being added to it.
